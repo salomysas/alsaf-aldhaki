@@ -1,3 +1,6 @@
 streamlit
 pdfplumber
 python-pptx
+streamlit
+pdfplumber
+python-pptx
